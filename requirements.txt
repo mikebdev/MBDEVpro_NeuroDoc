@@ -1,0 +1,9 @@
+
+rich
+orjson
+aiofiles
+numpy
+aiohttp
+pyjwt
+aiosqlite
+psutil

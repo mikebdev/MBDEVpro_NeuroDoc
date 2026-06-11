@@ -1,0 +1,11 @@
+﻿curious_scrape.json
+my_encoder_onnx/
+my_cross_encoder_onnx/
+.venv/
+__pycache__/
+*.onnx
+.env
+.redis
+.idea/
+token.txt
+salt.bin

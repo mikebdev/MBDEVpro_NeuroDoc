@@ -1,0 +1,1347 @@
+{
+  "string": {
+    "url": "https://docs.python.org/3/library/string.html",
+    "category": "string— Common string operations",
+    "title": "string— Common string operations¶"
+  },
+  "re": {
+    "url": "https://docs.python.org/3/library/re.html",
+    "category": "re— Regular expression operations",
+    "title": "re— Regular expression operations¶"
+  },
+  "contents": {
+    "url": "https://docs.python.org/3/library/posix.html",
+    "category": "posix— The most common POSIX system calls",
+    "title": "Notable Module Contents¶"
+  },
+  "difflib": {
+    "url": "https://docs.python.org/3/library/difflib.html",
+    "category": "difflib— Helpers for computing deltas",
+    "title": "difflib— Helpers for computing deltas¶"
+  },
+  "textwrap": {
+    "url": "https://docs.python.org/3/library/textwrap.html",
+    "category": "textwrap— Text wrapping and filling",
+    "title": "textwrap— Text wrapping and filling¶"
+  },
+  "unicodedata": {
+    "url": "https://docs.python.org/3/library/unicodedata.html",
+    "category": "unicodedata— Unicode Database",
+    "title": "unicodedata— Unicode Database¶"
+  },
+  "stringprep": {
+    "url": "https://docs.python.org/3/library/stringprep.html",
+    "category": "stringprep— Internet String Preparation",
+    "title": "stringprep— Internet String Preparation¶"
+  },
+  "readline": {
+    "url": "https://docs.python.org/3/library/readline.html",
+    "category": "readline— GNU readline interface",
+    "title": "readline— GNU readline interface¶"
+  },
+  "rlcompleter": {
+    "url": "https://docs.python.org/3/library/rlcompleter.html",
+    "category": "rlcompleter— Completion function for GNU readline",
+    "title": "rlcompleter— Completion function for GNU readline¶"
+  },
+  "codecs": {
+    "url": "https://docs.python.org/3/library/codecs.html",
+    "category": "codecs— Codec registry and base classes",
+    "title": "codecs— Codec registry and base classes¶"
+  },
+  "encodings": {
+    "url": "https://docs.python.org/3/library/codecs.html",
+    "category": "codecs— Codec registry and base classes",
+    "title": "encodings— Encodings package¶"
+  },
+  "encodings.idna": {
+    "url": "https://docs.python.org/3/library/codecs.html",
+    "category": "codecs— Codec registry and base classes",
+    "title": "encodings.idna— Internationalized Domain Names in Applications¶"
+  },
+  "encodings.mbcs": {
+    "url": "https://docs.python.org/3/library/codecs.html",
+    "category": "codecs— Codec registry and base classes",
+    "title": "encodings.mbcs— Windows ANSI codepage¶"
+  },
+  "encodings.utf_8_sig": {
+    "url": "https://docs.python.org/3/library/codecs.html",
+    "category": "codecs— Codec registry and base classes",
+    "title": "encodings.utf_8_sig— UTF-8 codec with BOM signature¶"
+  },
+  "datetime": {
+    "url": "https://docs.python.org/3/library/datetime.html",
+    "category": "datetime— Basic date and time types",
+    "title": "datetime— Basic date and time types¶"
+  },
+  "zoneinfo": {
+    "url": "https://docs.python.org/3/library/zoneinfo.html",
+    "category": "zoneinfo— IANA time zone support",
+    "title": "zoneinfo— IANA time zone support¶"
+  },
+  "calendar": {
+    "url": "https://docs.python.org/3/library/calendar.html",
+    "category": "calendar— General calendar-related functions",
+    "title": "calendar— General calendar-related functions¶"
+  },
+  "collections": {
+    "url": "https://docs.python.org/3/library/collections.html",
+    "category": "collections— Container datatypes",
+    "title": "collections— Container datatypes¶"
+  },
+  "collections.abc": {
+    "url": "https://docs.python.org/3/library/collections.abc.html",
+    "category": "collections.abc— Abstract Base Classes for Containers",
+    "title": "collections.abc— Abstract Base Classes for Containers¶"
+  },
+  "heapq": {
+    "url": "https://docs.python.org/3/library/heapq.html",
+    "category": "heapq— Heap queue algorithm",
+    "title": "heapq— Heap queue algorithm¶"
+  },
+  "bisect": {
+    "url": "https://docs.python.org/3/library/bisect.html",
+    "category": "bisect— Array bisection algorithm",
+    "title": "bisect— Array bisection algorithm¶"
+  },
+  "array": {
+    "url": "https://docs.python.org/3/library/array.html",
+    "category": "array— Efficient arrays of numeric values",
+    "title": "array— Efficient arrays of numeric values¶"
+  },
+  "weakref": {
+    "url": "https://docs.python.org/3/library/weakref.html",
+    "category": "weakref— Weak references",
+    "title": "weakref— Weak references¶"
+  },
+  "types": {
+    "url": "https://docs.python.org/3/library/types.html",
+    "category": "types— Dynamic type creation and names for built-in types",
+    "title": "types— Dynamic type creation and names for built-in types¶"
+  },
+  "copy": {
+    "url": "https://docs.python.org/3/library/copy.html",
+    "category": "copy— Shallow and deep copy operations",
+    "title": "copy— Shallow and deep copy operations¶"
+  },
+  "pprint": {
+    "url": "https://docs.python.org/3/library/pprint.html",
+    "category": "pprint— Data pretty printer",
+    "title": "pprint— Data pretty printer¶"
+  },
+  "reprlib": {
+    "url": "https://docs.python.org/3/library/reprlib.html",
+    "category": "reprlib— Alternaterepr()implementation",
+    "title": "reprlib— Alternaterepr()implementation¶"
+  },
+  "enum": {
+    "url": "https://docs.python.org/3/library/enum.html",
+    "category": "enum— Support for enumerations",
+    "title": "enum— Support for enumerations¶"
+  },
+  "graphlib": {
+    "url": "https://docs.python.org/3/library/graphlib.html",
+    "category": "graphlib— Functionality to operate with graph-like structures",
+    "title": "graphlib— Functionality to operate with graph-like structures¶"
+  },
+  "numbers": {
+    "url": "https://docs.python.org/3/library/numbers.html",
+    "category": "numbers— Numeric abstract base classes",
+    "title": "numbers— Numeric abstract base classes¶"
+  },
+  "math": {
+    "url": "https://docs.python.org/3/library/math.html",
+    "category": "math— Mathematical functions",
+    "title": "math— Mathematical functions¶"
+  },
+  "cmath": {
+    "url": "https://docs.python.org/3/library/cmath.html",
+    "category": "cmath— Mathematical functions for complex numbers",
+    "title": "cmath— Mathematical functions for complex numbers¶"
+  },
+  "decimal": {
+    "url": "https://docs.python.org/3/library/decimal.html",
+    "category": "decimal— Decimal fixed-point and floating-point arithmetic",
+    "title": "decimal— Decimal fixed-point and floating-point arithmetic¶"
+  },
+  "fractions": {
+    "url": "https://docs.python.org/3/library/fractions.html",
+    "category": "fractions— Rational numbers",
+    "title": "fractions— Rational numbers¶"
+  },
+  "random": {
+    "url": "https://docs.python.org/3/library/random.html",
+    "category": "random— Generate pseudo-random numbers",
+    "title": "random— Generate pseudo-random numbers¶"
+  },
+  "statistics": {
+    "url": "https://docs.python.org/3/library/statistics.html",
+    "category": "statistics— Mathematical statistics functions",
+    "title": "statistics— Mathematical statistics functions¶"
+  },
+  "itertools": {
+    "url": "https://docs.python.org/3/library/itertools.html",
+    "category": "itertools— Functions creating iterators for efficient looping",
+    "title": "itertools— Functions creating iterators for efficient looping¶"
+  },
+  "functools": {
+    "url": "https://docs.python.org/3/library/functools.html",
+    "category": "functools— Higher-order functions and operations on callable objects",
+    "title": "functools— Higher-order functions and operations on callable objects¶"
+  },
+  "operator": {
+    "url": "https://docs.python.org/3/library/operator.html",
+    "category": "operator— Standard operators as functions",
+    "title": "operator— Standard operators as functions¶"
+  },
+  "pathlib": {
+    "url": "https://docs.python.org/3/library/pathlib.html",
+    "category": "pathlib— Object-oriented filesystem paths",
+    "title": "pathlib— Object-oriented filesystem paths¶"
+  },
+  "os.path": {
+    "url": "https://docs.python.org/3/library/os.path.html",
+    "category": "os.path— Common pathname manipulations",
+    "title": "os.path— Common pathname manipulations¶"
+  },
+  "stat": {
+    "url": "https://docs.python.org/3/library/stat.html",
+    "category": "stat— Interpretingstat()results",
+    "title": "stat— Interpretingstat()results¶"
+  },
+  "filecmp": {
+    "url": "https://docs.python.org/3/library/filecmp.html",
+    "category": "filecmp— File and Directory Comparisons",
+    "title": "filecmp— File and Directory Comparisons¶"
+  },
+  "tempfile": {
+    "url": "https://docs.python.org/3/library/tempfile.html",
+    "category": "tempfile— Generate temporary files and directories",
+    "title": "tempfile— Generate temporary files and directories¶"
+  },
+  "glob": {
+    "url": "https://docs.python.org/3/library/glob.html",
+    "category": "glob— Unix style pathname pattern expansion",
+    "title": "glob— Unix style pathname pattern expansion¶"
+  },
+  "fnmatch": {
+    "url": "https://docs.python.org/3/library/fnmatch.html",
+    "category": "fnmatch— Unix filename pattern matching",
+    "title": "fnmatch— Unix filename pattern matching¶"
+  },
+  "linecache": {
+    "url": "https://docs.python.org/3/library/linecache.html",
+    "category": "linecache— Random access to text lines",
+    "title": "linecache— Random access to text lines¶"
+  },
+  "shutil": {
+    "url": "https://docs.python.org/3/library/shutil.html",
+    "category": "shutil— High-level file operations",
+    "title": "shutil— High-level file operations¶"
+  },
+  "pickle": {
+    "url": "https://docs.python.org/3/library/pickle.html",
+    "category": "pickle— Python object serialization",
+    "title": "pickle— Python object serialization¶"
+  },
+  "interface": {
+    "url": "https://docs.python.org/3/library/io.html",
+    "category": "io— Core tools for working with streams",
+    "title": "High-level Module Interface¶"
+  },
+  "copyreg": {
+    "url": "https://docs.python.org/3/library/copyreg.html",
+    "category": "copyreg— Registerpicklesupport functions",
+    "title": "copyreg— Registerpicklesupport functions¶"
+  },
+  "shelve": {
+    "url": "https://docs.python.org/3/library/shelve.html",
+    "category": "shelve— Python object persistence",
+    "title": "shelve— Python object persistence¶"
+  },
+  "marshal": {
+    "url": "https://docs.python.org/3/library/marshal.html",
+    "category": "marshal— Internal Python object serialization",
+    "title": "marshal— Internal Python object serialization¶"
+  },
+  "dbm": {
+    "url": "https://docs.python.org/3/library/dbm.html",
+    "category": "dbm— Interfaces to Unix “databases”",
+    "title": "dbm— Interfaces to Unix “databases”¶"
+  },
+  "dbm.sqlite3": {
+    "url": "https://docs.python.org/3/library/dbm.html",
+    "category": "dbm— Interfaces to Unix “databases”",
+    "title": "dbm.sqlite3— SQLite backend for dbm¶"
+  },
+  "dbm.gnu": {
+    "url": "https://docs.python.org/3/library/dbm.html",
+    "category": "dbm— Interfaces to Unix “databases”",
+    "title": "dbm.gnu— GNU database manager¶"
+  },
+  "dbm.ndbm": {
+    "url": "https://docs.python.org/3/library/dbm.html",
+    "category": "dbm— Interfaces to Unix “databases”",
+    "title": "dbm.ndbm— New Database Manager¶"
+  },
+  "dbm.dumb": {
+    "url": "https://docs.python.org/3/library/dbm.html",
+    "category": "dbm— Interfaces to Unix “databases”",
+    "title": "dbm.dumb— Portable DBM implementation¶"
+  },
+  "sqlite3": {
+    "url": "https://docs.python.org/3/library/sqlite3.html",
+    "category": "sqlite3— DB-API 2.0 interface for SQLite databases",
+    "title": "sqlite3— DB-API 2.0 interface for SQLite databases¶"
+  },
+  "functions": {
+    "url": "https://docs.python.org/3/library/concurrent.futures.html",
+    "category": "concurrent.futures— Launching parallel tasks",
+    "title": "Module Functions¶"
+  },
+  "constants": {
+    "url": "https://docs.python.org/3/library/sqlite3.html",
+    "category": "sqlite3— DB-API 2.0 interface for SQLite databases",
+    "title": "constants"
+  },
+  "zlib": {
+    "url": "https://docs.python.org/3/library/zlib.html",
+    "category": "zlib— Compression compatible withgzip",
+    "title": "zlib— Compression compatible withgzip¶"
+  },
+  "gzip": {
+    "url": "https://docs.python.org/3/library/gzip.html",
+    "category": "gzip— Support forgzipfiles",
+    "title": "gzip— Support forgzipfiles¶"
+  },
+  "bz2": {
+    "url": "https://docs.python.org/3/library/bz2.html",
+    "category": "bz2— Support forbzip2compression",
+    "title": "bz2— Support forbzip2compression¶"
+  },
+  "lzma": {
+    "url": "https://docs.python.org/3/library/lzma.html",
+    "category": "lzma— Compression using the LZMA algorithm",
+    "title": "lzma— Compression using the LZMA algorithm¶"
+  },
+  "zipfile": {
+    "url": "https://docs.python.org/3/library/zipfile.html",
+    "category": "zipfile— Work with ZIP archives",
+    "title": "zipfile— Work with ZIP archives¶"
+  },
+  "tarfile": {
+    "url": "https://docs.python.org/3/library/tarfile.html",
+    "category": "tarfile— Read and write tar archive files",
+    "title": "tarfile— Read and write tar archive files¶"
+  },
+  "csv": {
+    "url": "https://docs.python.org/3/library/csv.html",
+    "category": "csv— CSV File Reading and Writing",
+    "title": "csv— CSV File Reading and Writing¶"
+  },
+  "configparser": {
+    "url": "https://docs.python.org/3/library/configparser.html",
+    "category": "configparser— Configuration file parser",
+    "title": "configparser— Configuration file parser¶"
+  },
+  "tomllib": {
+    "url": "https://docs.python.org/3/library/tomllib.html",
+    "category": "tomllib— Parse TOML files",
+    "title": "tomllib— Parse TOML files¶"
+  },
+  "netrc": {
+    "url": "https://docs.python.org/3/library/netrc.html",
+    "category": "netrc— netrc file processing",
+    "title": "netrc— netrc file processing¶"
+  },
+  "plistlib": {
+    "url": "https://docs.python.org/3/library/plistlib.html",
+    "category": "plistlib— Generate and parse Apple.plistfiles",
+    "title": "plistlib— Generate and parse Apple.plistfiles¶"
+  },
+  "hashlib": {
+    "url": "https://docs.python.org/3/library/hashlib.html",
+    "category": "hashlib— Secure hashes and message digests",
+    "title": "hashlib— Secure hashes and message digests¶"
+  },
+  "hmac": {
+    "url": "https://docs.python.org/3/library/hmac.html",
+    "category": "hmac— Keyed-Hashing for Message Authentication",
+    "title": "hmac— Keyed-Hashing for Message Authentication¶"
+  },
+  "secrets": {
+    "url": "https://docs.python.org/3/library/secrets.html",
+    "category": "secrets— Generate secure random numbers for managing secrets",
+    "title": "secrets— Generate secure random numbers for managing secrets¶"
+  },
+  "os": {
+    "url": "https://docs.python.org/3/library/os.html",
+    "category": "os— Miscellaneous operating system interfaces",
+    "title": "os— Miscellaneous operating system interfaces¶"
+  },
+  "io": {
+    "url": "https://docs.python.org/3/library/io.html",
+    "category": "io— Core tools for working with streams",
+    "title": "io— Core tools for working with streams¶"
+  },
+  "time": {
+    "url": "https://docs.python.org/3/library/time.html",
+    "category": "time— Time access and conversions",
+    "title": "time— Time access and conversions¶"
+  },
+  "logging": {
+    "url": "https://docs.python.org/3/library/logging.html",
+    "category": "logging— Logging facility for Python",
+    "title": "logging— Logging facility for Python¶"
+  },
+  "level-functions": {
+    "url": "https://docs.python.org/3/library/traceback.html",
+    "category": "traceback— Print or retrieve a stack traceback",
+    "title": "Examples of Using the Module-Level Functions¶"
+  },
+  "level-attributes": {
+    "url": "https://docs.python.org/3/library/logging.html",
+    "category": "logging— Logging facility for Python",
+    "title": "Module-Level Attributes¶"
+  },
+  "logging.config": {
+    "url": "https://docs.python.org/3/library/logging.config.html",
+    "category": "logging.config— Logging configuration",
+    "title": "logging.config— Logging configuration¶"
+  },
+  "logging.handlers": {
+    "url": "https://docs.python.org/3/library/logging.handlers.html",
+    "category": "logging.handlers— Logging handlers",
+    "title": "logging.handlers— Logging handlers¶"
+  },
+  "platform": {
+    "url": "https://docs.python.org/3/library/platform.html",
+    "category": "platform—  Access to underlying platform’s identifying data",
+    "title": "platform—  Access to underlying platform’s identifying data¶"
+  },
+  "errno": {
+    "url": "https://docs.python.org/3/library/errno.html",
+    "category": "errno— Standard errno system symbols",
+    "title": "errno— Standard errno system symbols¶"
+  },
+  "ctypes": {
+    "url": "https://docs.python.org/3/library/ctypes.html",
+    "category": "ctypes— A foreign function library for Python",
+    "title": "ctypes— A foreign function library for Python¶"
+  },
+  "argparse": {
+    "url": "https://docs.python.org/3/library/argparse.html",
+    "category": "argparse— Parser for command-line options, arguments and subcommands",
+    "title": "argparse— Parser for command-line options, arguments and subcommands¶"
+  },
+  "optparse": {
+    "url": "https://docs.python.org/3/library/optparse.html",
+    "category": "optparse— Parser for command line options",
+    "title": "optparse— Parser for command line options¶"
+  },
+  "getpass": {
+    "url": "https://docs.python.org/3/library/getpass.html",
+    "category": "getpass— Portable password input",
+    "title": "getpass— Portable password input¶"
+  },
+  "fileinput": {
+    "url": "https://docs.python.org/3/library/fileinput.html",
+    "category": "fileinput— Iterate over lines from multiple input streams",
+    "title": "fileinput— Iterate over lines from multiple input streams¶"
+  },
+  "curses": {
+    "url": "https://docs.python.org/3/library/curses.html",
+    "category": "curses.textpad— Text input widget for curses programs",
+    "title": "curses— Terminal handling for character-cell displays¶"
+  },
+  "curses.textpad": {
+    "url": "https://docs.python.org/3/library/curses.html",
+    "category": "curses.textpad— Text input widget for curses programs",
+    "title": "curses.textpad— Text input widget for curses programs¶"
+  },
+  "curses.ascii": {
+    "url": "https://docs.python.org/3/library/curses.ascii.html",
+    "category": "curses.ascii— Utilities for ASCII characters",
+    "title": "curses.ascii— Utilities for ASCII characters¶"
+  },
+  "curses.panel": {
+    "url": "https://docs.python.org/3/library/curses.panel.html",
+    "category": "curses.panel— A panel stack extension for curses",
+    "title": "curses.panel— A panel stack extension for curses¶"
+  },
+  "threading": {
+    "url": "https://docs.python.org/3/library/threading.html",
+    "category": "threading— Thread-based parallelism",
+    "title": "threading— Thread-based parallelism¶"
+  },
+  "multiprocessing": {
+    "url": "https://docs.python.org/3/library/multiprocessing.html",
+    "category": "multiprocessing— Process-based parallelism",
+    "title": "multiprocessing— Process-based parallelism¶"
+  },
+  "multiprocessing.sharedctypes": {
+    "url": "https://docs.python.org/3/library/multiprocessing.html",
+    "category": "multiprocessing— Process-based parallelism",
+    "title": "multiprocessing.sharedctypes"
+  },
+  "multiprocessing.pool": {
+    "url": "https://docs.python.org/3/library/multiprocessing.html",
+    "category": "multiprocessing— Process-based parallelism",
+    "title": "multiprocessing.pool"
+  },
+  "multiprocessing.connection": {
+    "url": "https://docs.python.org/3/library/multiprocessing.html",
+    "category": "multiprocessing— Process-based parallelism",
+    "title": "multiprocessing.connection"
+  },
+  "multiprocessing.dummy": {
+    "url": "https://docs.python.org/3/library/multiprocessing.html",
+    "category": "multiprocessing— Process-based parallelism",
+    "title": "multiprocessing.dummy"
+  },
+  "multiprocessing.shared_memory": {
+    "url": "https://docs.python.org/3/library/multiprocessing.shared_memory.html",
+    "category": "multiprocessing.shared_memory— Shared memory for direct access across processes",
+    "title": "multiprocessing.shared_memory— Shared memory for direct access across processes¶"
+  },
+  "concurrent.futures": {
+    "url": "https://docs.python.org/3/library/concurrent.futures.html",
+    "category": "concurrent.futures— Launching parallel tasks",
+    "title": "concurrent.futures— Launching parallel tasks¶"
+  },
+  "subprocess": {
+    "url": "https://docs.python.org/3/library/subprocess.html",
+    "category": "subprocess— Subprocess management",
+    "title": "subprocess— Subprocess management¶"
+  },
+  "sched": {
+    "url": "https://docs.python.org/3/library/sched.html",
+    "category": "sched— Event scheduler",
+    "title": "sched— Event scheduler¶"
+  },
+  "queue": {
+    "url": "https://docs.python.org/3/library/queue.html",
+    "category": "queue— A synchronized queue class",
+    "title": "queue— A synchronized queue class¶"
+  },
+  "contextvars": {
+    "url": "https://docs.python.org/3/library/contextvars.html",
+    "category": "contextvars— Context Variables",
+    "title": "contextvars— Context Variables¶"
+  },
+  "_thread": {
+    "url": "https://docs.python.org/3/library/_thread.html",
+    "category": "_thread— Low-level threading API",
+    "title": "_thread— Low-level threading API¶"
+  },
+  "asyncio": {
+    "url": "https://docs.python.org/3/library/asyncio.html",
+    "category": "asyncio— Asynchronous I/O",
+    "title": "asyncio— Asynchronous I/O¶"
+  },
+  "socket": {
+    "url": "https://docs.python.org/3/library/socket.html",
+    "category": "socket— Low-level networking interface",
+    "title": "socket— Low-level networking interface¶"
+  },
+  "ssl": {
+    "url": "https://docs.python.org/3/library/ssl.html",
+    "category": "ssl— TLS/SSL wrapper for socket objects",
+    "title": "ssl— TLS/SSL wrapper for socket objects¶"
+  },
+  "select": {
+    "url": "https://docs.python.org/3/library/select.html",
+    "category": "select— Waiting for I/O completion",
+    "title": "select— Waiting for I/O completion¶"
+  },
+  "selectors": {
+    "url": "https://docs.python.org/3/library/selectors.html",
+    "category": "selectors— High-level I/O multiplexing",
+    "title": "selectors— High-level I/O multiplexing¶"
+  },
+  "signal": {
+    "url": "https://docs.python.org/3/library/signal.html",
+    "category": "signal— Set handlers for asynchronous events",
+    "title": "signal— Set handlers for asynchronous events¶"
+  },
+  "mmap": {
+    "url": "https://docs.python.org/3/library/mmap.html",
+    "category": "mmap— Memory-mapped file support",
+    "title": "mmap— Memory-mapped file support¶"
+  },
+  "email": {
+    "url": "https://docs.python.org/3/library/email.html",
+    "category": "email— An email and MIME handling package",
+    "title": "email— An email and MIME handling package¶"
+  },
+  "json": {
+    "url": "https://docs.python.org/3/library/json.html",
+    "category": "json— JSON encoder and decoder",
+    "title": "json— JSON encoder and decoder¶"
+  },
+  "json.tool": {
+    "url": "https://docs.python.org/3/library/json.html",
+    "category": "json— JSON encoder and decoder",
+    "title": "Command Line Interface¶"
+  },
+  "mailbox": {
+    "url": "https://docs.python.org/3/library/mailbox.html",
+    "category": "mailbox— Manipulate mailboxes in various formats",
+    "title": "mailbox— Manipulate mailboxes in various formats¶"
+  },
+  "mimetypes": {
+    "url": "https://docs.python.org/3/library/mimetypes.html",
+    "category": "mimetypes— Map filenames to MIME types",
+    "title": "mimetypes— Map filenames to MIME types¶"
+  },
+  "base64": {
+    "url": "https://docs.python.org/3/library/base64.html",
+    "category": "base64— Base16, Base32, Base64, Base85 Data Encodings",
+    "title": "base64— Base16, Base32, Base64, Base85 Data Encodings¶"
+  },
+  "binascii": {
+    "url": "https://docs.python.org/3/library/binascii.html",
+    "category": "binascii— Convert between binary and ASCII",
+    "title": "binascii— Convert between binary and ASCII¶"
+  },
+  "quopri": {
+    "url": "https://docs.python.org/3/library/quopri.html",
+    "category": "quopri— Encode and decode MIME quoted-printable data",
+    "title": "quopri— Encode and decode MIME quoted-printable data¶"
+  },
+  "html": {
+    "url": "https://docs.python.org/3/library/html.html",
+    "category": "html— HyperText Markup Language support",
+    "title": "html— HyperText Markup Language support¶"
+  },
+  "html.parser": {
+    "url": "https://docs.python.org/3/library/html.parser.html",
+    "category": "html.parser— Simple HTML and XHTML parser",
+    "title": "html.parser— Simple HTML and XHTML parser¶"
+  },
+  "html.entities": {
+    "url": "https://docs.python.org/3/library/html.entities.html",
+    "category": "html.entities— Definitions of HTML general entities",
+    "title": "html.entities— Definitions of HTML general entities¶"
+  },
+  "xml": {
+    "url": "https://docs.python.org/3/library/xml.html",
+    "category": "XML Processing Modules",
+    "title": "XML Processing Modules¶"
+  },
+  "xml.etree.ElementTree": {
+    "url": "https://docs.python.org/3/library/xml.etree.elementtree.html",
+    "category": "xml.etree.ElementTree— The ElementTree XML API",
+    "title": "xml.etree.ElementTree— The ElementTree XML API¶"
+  },
+  "xml.dom": {
+    "url": "https://docs.python.org/3/library/xml.dom.html",
+    "category": "xml.dom— The Document Object Model API",
+    "title": "xml.dom— The Document Object Model API¶"
+  },
+  "xml.dom.minidom": {
+    "url": "https://docs.python.org/3/library/xml.dom.minidom.html",
+    "category": "xml.dom.minidom— Minimal DOM implementation",
+    "title": "xml.dom.minidom— Minimal DOM implementation¶"
+  },
+  "xml.dom.pulldom": {
+    "url": "https://docs.python.org/3/library/xml.dom.pulldom.html",
+    "category": "xml.dom.pulldom— Support for building partial DOM trees",
+    "title": "xml.dom.pulldom— Support for building partial DOM trees¶"
+  },
+  "xml.sax": {
+    "url": "https://docs.python.org/3/library/xml.sax.html",
+    "category": "xml.sax— Support for SAX2 parsers",
+    "title": "xml.sax— Support for SAX2 parsers¶"
+  },
+  "xml.sax.handler": {
+    "url": "https://docs.python.org/3/library/xml.sax.handler.html",
+    "category": "xml.sax.handler— Base classes for SAX handlers",
+    "title": "xml.sax.handler— Base classes for SAX handlers¶"
+  },
+  "xml.sax.saxutils": {
+    "url": "https://docs.python.org/3/library/xml.sax.utils.html",
+    "category": "xml.sax.saxutils— SAX Utilities",
+    "title": "xml.sax.saxutils— SAX Utilities¶"
+  },
+  "xml.sax.xmlreader": {
+    "url": "https://docs.python.org/3/library/xml.sax.reader.html",
+    "category": "xml.sax.xmlreader— Interface for XML parsers",
+    "title": "xml.sax.xmlreader— Interface for XML parsers¶"
+  },
+  "xml.parsers.expat": {
+    "url": "https://docs.python.org/3/library/pyexpat.html",
+    "category": "xml.parsers.expat— Fast XML parsing using Expat",
+    "title": "xml.parsers.expat— Fast XML parsing using Expat¶"
+  },
+  "xml.parsers.expat.model": {
+    "url": "https://docs.python.org/3/library/pyexpat.html",
+    "category": "xml.parsers.expat— Fast XML parsing using Expat",
+    "title": "Content Model Descriptions¶"
+  },
+  "xml.parsers.expat.errors": {
+    "url": "https://docs.python.org/3/library/pyexpat.html",
+    "category": "xml.parsers.expat— Fast XML parsing using Expat",
+    "title": "Expat error constants¶"
+  },
+  "webbrowser": {
+    "url": "https://docs.python.org/3/library/webbrowser.html",
+    "category": "webbrowser— Convenient web-browser controller",
+    "title": "webbrowser— Convenient web-browser controller¶"
+  },
+  "wsgiref": {
+    "url": "https://docs.python.org/3/library/wsgiref.html",
+    "category": "wsgiref— WSGI Utilities and Reference Implementation",
+    "title": "wsgiref— WSGI Utilities and Reference Implementation¶"
+  },
+  "wsgiref.util": {
+    "url": "https://docs.python.org/3/library/wsgiref.html",
+    "category": "wsgiref— WSGI Utilities and Reference Implementation",
+    "title": "wsgiref.util– WSGI environment utilities¶"
+  },
+  "wsgiref.headers": {
+    "url": "https://docs.python.org/3/library/wsgiref.html",
+    "category": "wsgiref— WSGI Utilities and Reference Implementation",
+    "title": "wsgiref.headers– WSGI response header tools¶"
+  },
+  "wsgiref.simple_server": {
+    "url": "https://docs.python.org/3/library/wsgiref.html",
+    "category": "wsgiref— WSGI Utilities and Reference Implementation",
+    "title": "wsgiref.simple_server– a simple WSGI HTTP server¶"
+  },
+  "wsgiref.validate": {
+    "url": "https://docs.python.org/3/library/wsgiref.html",
+    "category": "wsgiref— WSGI Utilities and Reference Implementation",
+    "title": "wsgiref.validate— WSGI conformance checker¶"
+  },
+  "wsgiref.handlers": {
+    "url": "https://docs.python.org/3/library/wsgiref.html",
+    "category": "wsgiref— WSGI Utilities and Reference Implementation",
+    "title": "wsgiref.handlers– server/gateway base classes¶"
+  },
+  "wsgiref.types": {
+    "url": "https://docs.python.org/3/library/wsgiref.html",
+    "category": "wsgiref— WSGI Utilities and Reference Implementation",
+    "title": "wsgiref.types– WSGI types for static type checking¶"
+  },
+  "urllib": {
+    "url": "https://docs.python.org/3/library/urllib.html",
+    "category": "urllib— URL handling modules",
+    "title": "urllib— URL handling modules¶"
+  },
+  "urllib.request": {
+    "url": "https://docs.python.org/3/library/urllib.request.html",
+    "category": "urllib.response— Response classes used by urllib",
+    "title": "urllib.request— Extensible library for opening URLs¶"
+  },
+  "urllib.response": {
+    "url": "https://docs.python.org/3/library/urllib.request.html",
+    "category": "urllib.response— Response classes used by urllib",
+    "title": "urllib.response— Response classes used by urllib¶"
+  },
+  "urllib.parse": {
+    "url": "https://docs.python.org/3/library/urllib.parse.html",
+    "category": "urllib.parse— Parse URLs into components",
+    "title": "urllib.parse— Parse URLs into components¶"
+  },
+  "urllib.error": {
+    "url": "https://docs.python.org/3/library/urllib.error.html",
+    "category": "urllib.error— Exception classes raised by urllib.request",
+    "title": "urllib.error— Exception classes raised by urllib.request¶"
+  },
+  "urllib.robotparser": {
+    "url": "https://docs.python.org/3/library/urllib.robotparser.html",
+    "category": "urllib.robotparser—  Parser for robots.txt",
+    "title": "urllib.robotparser—  Parser for robots.txt¶"
+  },
+  "http": {
+    "url": "https://docs.python.org/3/library/http.html",
+    "category": "http— HTTP modules",
+    "title": "http— HTTP modules¶"
+  },
+  "http.client": {
+    "url": "https://docs.python.org/3/library/http.client.html",
+    "category": "http.client— HTTP protocol client",
+    "title": "http.client— HTTP protocol client¶"
+  },
+  "ftplib": {
+    "url": "https://docs.python.org/3/library/ftplib.html",
+    "category": "ftplib— FTP protocol client",
+    "title": "ftplib— FTP protocol client¶"
+  },
+  "variables": {
+    "url": "https://docs.python.org/3/library/ftplib.html",
+    "category": "ftplib— FTP protocol client",
+    "title": "variables"
+  },
+  "poplib": {
+    "url": "https://docs.python.org/3/library/poplib.html",
+    "category": "poplib— POP3 protocol client",
+    "title": "poplib— POP3 protocol client¶"
+  },
+  "imaplib": {
+    "url": "https://docs.python.org/3/library/imaplib.html",
+    "category": "imaplib— IMAP4 protocol client",
+    "title": "imaplib— IMAP4 protocol client¶"
+  },
+  "smtplib": {
+    "url": "https://docs.python.org/3/library/smtplib.html",
+    "category": "smtplib— SMTP protocol client",
+    "title": "smtplib— SMTP protocol client¶"
+  },
+  "uuid": {
+    "url": "https://docs.python.org/3/library/uuid.html",
+    "category": "uuid— UUID objects according toRFC 4122",
+    "title": "uuid— UUID objects according toRFC 4122¶"
+  },
+  "socketserver": {
+    "url": "https://docs.python.org/3/library/socketserver.html",
+    "category": "socketserver— A framework for network servers",
+    "title": "socketserver— A framework for network servers¶"
+  },
+  "http.server": {
+    "url": "https://docs.python.org/3/library/http.server.html",
+    "category": "http.server— HTTP servers",
+    "title": "http.server— HTTP servers¶"
+  },
+  "http.cookies": {
+    "url": "https://docs.python.org/3/library/http.cookies.html",
+    "category": "http.cookies— HTTP state management",
+    "title": "http.cookies— HTTP state management¶"
+  },
+  "http.cookiejar": {
+    "url": "https://docs.python.org/3/library/http.cookiejar.html",
+    "category": "http.cookiejar— Cookie handling for HTTP clients",
+    "title": "http.cookiejar— Cookie handling for HTTP clients¶"
+  },
+  "xmlrpc": {
+    "url": "https://docs.python.org/3/library/xmlrpc.html",
+    "category": "xmlrpc— XMLRPC server and client modules",
+    "title": "xmlrpc— XMLRPC server and client modules¶"
+  },
+  "xmlrpc.client": {
+    "url": "https://docs.python.org/3/library/xmlrpc.client.html",
+    "category": "xmlrpc.client— XML-RPC client access",
+    "title": "xmlrpc.client— XML-RPC client access¶"
+  },
+  "xmlrpc.server": {
+    "url": "https://docs.python.org/3/library/xmlrpc.server.html",
+    "category": "xmlrpc.server— Basic XML-RPC servers",
+    "title": "xmlrpc.server— Basic XML-RPC servers¶"
+  },
+  "ipaddress": {
+    "url": "https://docs.python.org/3/library/ipaddress.html",
+    "category": "ipaddress— IPv4/IPv6 manipulation library",
+    "title": "ipaddress— IPv4/IPv6 manipulation library¶"
+  },
+  "wave": {
+    "url": "https://docs.python.org/3/library/wave.html",
+    "category": "wave— Read and write WAV files",
+    "title": "wave— Read and write WAV files¶"
+  },
+  "colorsys": {
+    "url": "https://docs.python.org/3/library/colorsys.html",
+    "category": "colorsys— Conversions between color systems",
+    "title": "colorsys— Conversions between color systems¶"
+  },
+  "gettext": {
+    "url": "https://docs.python.org/3/library/gettext.html",
+    "category": "gettext— Multilingual internationalization services",
+    "title": "gettext— Multilingual internationalization services¶"
+  },
+  "locale": {
+    "url": "https://docs.python.org/3/library/locale.html",
+    "category": "locale— Internationalization services",
+    "title": "locale— Internationalization services¶"
+  },
+  "turtle": {
+    "url": "https://docs.python.org/3/library/turtle.html",
+    "category": "turtle— Turtle graphics",
+    "title": "turtle— Turtle graphics¶"
+  },
+  "namespace": {
+    "url": "https://docs.python.org/3/library/turtle.html",
+    "category": "turtle— Turtle graphics",
+    "title": "namespace"
+  },
+  "turtledemo": {
+    "url": "https://docs.python.org/3/library/turtle.html",
+    "category": "turtle— Turtle graphics",
+    "title": "turtledemo— Demo scripts¶"
+  },
+  "cmd": {
+    "url": "https://docs.python.org/3/library/cmd.html",
+    "category": "cmd— Support for line-oriented command interpreters",
+    "title": "cmd— Support for line-oriented command interpreters¶"
+  },
+  "shlex": {
+    "url": "https://docs.python.org/3/library/shlex.html",
+    "category": "shlex— Simple lexical analysis",
+    "title": "shlex— Simple lexical analysis¶"
+  },
+  "tkinter": {
+    "url": "https://docs.python.org/3/library/tkinter.html",
+    "category": "tkinter— Python interface to Tcl/Tk",
+    "title": "tkinter— Python interface to Tcl/Tk¶"
+  },
+  "tkinter.colorchooser": {
+    "url": "https://docs.python.org/3/library/tkinter.colorchooser.html",
+    "category": "tkinter.colorchooser— Color choosing dialog",
+    "title": "tkinter.colorchooser— Color choosing dialog¶"
+  },
+  "tkinter.font": {
+    "url": "https://docs.python.org/3/library/tkinter.font.html",
+    "category": "tkinter.font— Tkinter font wrapper",
+    "title": "tkinter.font— Tkinter font wrapper¶"
+  },
+  "tkinter.simpledialog": {
+    "url": "https://docs.python.org/3/library/dialog.html",
+    "category": "Tkinter Dialogs",
+    "title": "tkinter.simpledialog— Standard Tkinter input dialogs¶"
+  },
+  "tkinter.filedialog": {
+    "url": "https://docs.python.org/3/library/dialog.html",
+    "category": "Tkinter Dialogs",
+    "title": "tkinter.filedialog— File selection dialogs¶"
+  },
+  "tkinter.commondialog": {
+    "url": "https://docs.python.org/3/library/dialog.html",
+    "category": "Tkinter Dialogs",
+    "title": "tkinter.commondialog— Dialog window templates¶"
+  },
+  "tkinter.messagebox": {
+    "url": "https://docs.python.org/3/library/tkinter.messagebox.html",
+    "category": "tkinter.messagebox— Tkinter message prompts",
+    "title": "tkinter.messagebox— Tkinter message prompts¶"
+  },
+  "tkinter.scrolledtext": {
+    "url": "https://docs.python.org/3/library/tkinter.scrolledtext.html",
+    "category": "tkinter.scrolledtext— Scrolled Text Widget",
+    "title": "tkinter.scrolledtext— Scrolled Text Widget¶"
+  },
+  "tkinter.dnd": {
+    "url": "https://docs.python.org/3/library/tkinter.dnd.html",
+    "category": "tkinter.dnd— Drag and drop support",
+    "title": "tkinter.dnd— Drag and drop support¶"
+  },
+  "tkinter.ttk": {
+    "url": "https://docs.python.org/3/library/tkinter.ttk.html",
+    "category": "tkinter.ttk— Tk themed widgets",
+    "title": "tkinter.ttk— Tk themed widgets¶"
+  },
+  "idlelib": {
+    "url": "https://docs.python.org/3/library/idle.html",
+    "category": "IDLE — Python editor and shell",
+    "title": "idlelib — implementation of IDLE application¶"
+  },
+  "pydoc": {
+    "url": "https://docs.python.org/3/library/pydoc.html",
+    "category": "pydoc— Documentation generator and online help system",
+    "title": "pydoc— Documentation generator and online help system¶"
+  },
+  "doctest": {
+    "url": "https://docs.python.org/3/library/doctest.html",
+    "category": "doctest— Test interactive Python examples",
+    "title": "doctest— Test interactive Python examples¶"
+  },
+  "unittest": {
+    "url": "https://docs.python.org/3/library/unittest.html",
+    "category": "unittest— Unit testing framework",
+    "title": "unittest— Unit testing framework¶"
+  },
+  "fixtures": {
+    "url": "https://docs.python.org/3/library/unittest.html",
+    "category": "unittest— Unit testing framework",
+    "title": "Class and Module Fixtures¶"
+  },
+  "and-teardownmodule": {
+    "url": "https://docs.python.org/3/library/unittest.html",
+    "category": "unittest— Unit testing framework",
+    "title": "and-teardownmodule"
+  },
+  "unittest.mock": {
+    "url": "https://docs.python.org/3/library/unittest.mock.html",
+    "category": "unittest.mock— mock object library",
+    "title": "unittest.mock— mock object library¶"
+  },
+  "test": {
+    "url": "https://docs.python.org/3/library/test.html",
+    "category": "test.support.warnings_helper— Utilities for warnings tests",
+    "title": "test— Regression tests package for Python¶"
+  },
+  "test.regrtest": {
+    "url": "https://docs.python.org/3/library/test.html",
+    "category": "test.support.warnings_helper— Utilities for warnings tests",
+    "title": "Running tests using the command-line interface¶"
+  },
+  "test.support": {
+    "url": "https://docs.python.org/3/library/test.html",
+    "category": "test.support.warnings_helper— Utilities for warnings tests",
+    "title": "test.support— Utilities for the Python test suite¶"
+  },
+  "test.support.socket_helper": {
+    "url": "https://docs.python.org/3/library/test.html",
+    "category": "test.support.warnings_helper— Utilities for warnings tests",
+    "title": "test.support.socket_helper— Utilities for socket tests¶"
+  },
+  "test.support.script_helper": {
+    "url": "https://docs.python.org/3/library/test.html",
+    "category": "test.support.warnings_helper— Utilities for warnings tests",
+    "title": "test.support.script_helper— Utilities for the Python execution tests¶"
+  },
+  "test.support.bytecode_helper": {
+    "url": "https://docs.python.org/3/library/test.html",
+    "category": "test.support.warnings_helper— Utilities for warnings tests",
+    "title": "test.support.bytecode_helper— Support tools for testing correct bytecode generation¶"
+  },
+  "test.support.threading_helper": {
+    "url": "https://docs.python.org/3/library/test.html",
+    "category": "test.support.warnings_helper— Utilities for warnings tests",
+    "title": "test.support.threading_helper— Utilities for threading tests¶"
+  },
+  "test.support.os_helper": {
+    "url": "https://docs.python.org/3/library/test.html",
+    "category": "test.support.warnings_helper— Utilities for warnings tests",
+    "title": "test.support.os_helper— Utilities for os tests¶"
+  },
+  "test.support.import_helper": {
+    "url": "https://docs.python.org/3/library/test.html",
+    "category": "test.support.warnings_helper— Utilities for warnings tests",
+    "title": "test.support.import_helper— Utilities for import tests¶"
+  },
+  "test.support.warnings_helper": {
+    "url": "https://docs.python.org/3/library/test.html",
+    "category": "test.support.warnings_helper— Utilities for warnings tests",
+    "title": "test.support.warnings_helper— Utilities for warnings tests¶"
+  },
+  "bdb": {
+    "url": "https://docs.python.org/3/library/bdb.html",
+    "category": "bdb— Debugger framework",
+    "title": "bdb— Debugger framework¶"
+  },
+  "faulthandler": {
+    "url": "https://docs.python.org/3/library/faulthandler.html",
+    "category": "faulthandler— Dump the Python traceback",
+    "title": "faulthandler— Dump the Python traceback¶"
+  },
+  "pdb": {
+    "url": "https://docs.python.org/3/library/pdb.html",
+    "category": "pdb— The Python Debugger",
+    "title": "pdb— The Python Debugger¶"
+  },
+  "cProfile": {
+    "url": "https://docs.python.org/3/library/profile.html",
+    "category": "The Python Profilers",
+    "title": "profileandcProfileModule Reference¶"
+  },
+  "timeit": {
+    "url": "https://docs.python.org/3/library/timeit.html",
+    "category": "timeit— Measure execution time of small code snippets",
+    "title": "timeit— Measure execution time of small code snippets¶"
+  },
+  "trace": {
+    "url": "https://docs.python.org/3/library/trace.html",
+    "category": "trace— Trace or track Python statement execution",
+    "title": "trace— Trace or track Python statement execution¶"
+  },
+  "tracemalloc": {
+    "url": "https://docs.python.org/3/library/tracemalloc.html",
+    "category": "tracemalloc— Trace memory allocations",
+    "title": "tracemalloc— Trace memory allocations¶"
+  },
+  "ensurepip": {
+    "url": "https://docs.python.org/3/library/ensurepip.html",
+    "category": "ensurepip— Bootstrapping thepipinstaller",
+    "title": "ensurepip— Bootstrapping thepipinstaller¶"
+  },
+  "api": {
+    "url": "https://docs.python.org/3/library/ensurepip.html",
+    "category": "ensurepip— Bootstrapping thepipinstaller",
+    "title": "Module API¶"
+  },
+  "venv": {
+    "url": "https://docs.python.org/3/library/venv.html",
+    "category": "venv— Creation of virtual environments",
+    "title": "venv— Creation of virtual environments¶"
+  },
+  "zipapp": {
+    "url": "https://docs.python.org/3/library/zipapp.html",
+    "category": "zipapp— Manage executable Python zip archives",
+    "title": "zipapp— Manage executable Python zip archives¶"
+  },
+  "sys": {
+    "url": "https://docs.python.org/3/library/sys.html",
+    "category": "sys— System-specific parameters and functions",
+    "title": "sys— System-specific parameters and functions¶"
+  },
+  "sys.monitoring": {
+    "url": "https://docs.python.org/3/library/sys.monitoring.html",
+    "category": "sys.monitoring— Execution event monitoring",
+    "title": "sys.monitoring— Execution event monitoring¶"
+  },
+  "sysconfig": {
+    "url": "https://docs.python.org/3/library/sysconfig.html",
+    "category": "sysconfig— Provide access to Python’s configuration information",
+    "title": "sysconfig— Provide access to Python’s configuration information¶"
+  },
+  "builtins": {
+    "url": "https://docs.python.org/3/library/builtins.html",
+    "category": "builtins— Built-in objects",
+    "title": "builtins— Built-in objects¶"
+  },
+  "__main__": {
+    "url": "https://docs.python.org/3/library/__main__.html",
+    "category": "__main__— Top-level code environment",
+    "title": "__main__— Top-level code environment¶"
+  },
+  "warnings": {
+    "url": "https://docs.python.org/3/library/warnings.html",
+    "category": "warnings— Warning control",
+    "title": "warnings— Warning control¶"
+  },
+  "dataclasses": {
+    "url": "https://docs.python.org/3/library/dataclasses.html",
+    "category": "dataclasses— Data Classes",
+    "title": "dataclasses— Data Classes¶"
+  },
+  "contextlib": {
+    "url": "https://docs.python.org/3/library/contextlib.html",
+    "category": "contextlib— Utilities forwith-statement contexts",
+    "title": "contextlib— Utilities forwith-statement contexts¶"
+  },
+  "abc": {
+    "url": "https://docs.python.org/3/library/abc.html",
+    "category": "abc— Abstract Base Classes",
+    "title": "abc— Abstract Base Classes¶"
+  },
+  "atexit": {
+    "url": "https://docs.python.org/3/library/atexit.html",
+    "category": "atexit— Exit handlers",
+    "title": "atexit— Exit handlers¶"
+  },
+  "traceback": {
+    "url": "https://docs.python.org/3/library/traceback.html",
+    "category": "traceback— Print or retrieve a stack traceback",
+    "title": "traceback— Print or retrieve a stack traceback¶"
+  },
+  "__future__": {
+    "url": "https://docs.python.org/3/library/__future__.html",
+    "category": "__future__— Future statement definitions",
+    "title": "__future__— Future statement definitions¶"
+  },
+  "gc": {
+    "url": "https://docs.python.org/3/library/gc.html",
+    "category": "gc— Garbage Collector interface",
+    "title": "gc— Garbage Collector interface¶"
+  },
+  "site": {
+    "url": "https://docs.python.org/3/library/site.html",
+    "category": "site— Site-specific configuration hook",
+    "title": "site— Site-specific configuration hook¶"
+  },
+  "sitecustomize": {
+    "url": "https://docs.python.org/3/library/site.html",
+    "category": "site— Site-specific configuration hook",
+    "title": "sitecustomize¶"
+  },
+  "usercustomize": {
+    "url": "https://docs.python.org/3/library/site.html",
+    "category": "site— Site-specific configuration hook",
+    "title": "usercustomize¶"
+  },
+  "code": {
+    "url": "https://docs.python.org/3/library/code.html",
+    "category": "code— Interpreter base classes",
+    "title": "code— Interpreter base classes¶"
+  },
+  "codeop": {
+    "url": "https://docs.python.org/3/library/codeop.html",
+    "category": "codeop— Compile Python code",
+    "title": "codeop— Compile Python code¶"
+  },
+  "zipimport": {
+    "url": "https://docs.python.org/3/library/zipimport.html",
+    "category": "zipimport— Import modules from Zip archives",
+    "title": "zipimport— Import modules from Zip archives¶"
+  },
+  "pkgutil": {
+    "url": "https://docs.python.org/3/library/pkgutil.html",
+    "category": "pkgutil— Package extension utility",
+    "title": "pkgutil— Package extension utility¶"
+  },
+  "modulefinder": {
+    "url": "https://docs.python.org/3/library/modulefinder.html",
+    "category": "modulefinder— Find modules used by a script",
+    "title": "modulefinder— Find modules used by a script¶"
+  },
+  "runpy": {
+    "url": "https://docs.python.org/3/library/runpy.html",
+    "category": "runpy— Locating and executing Python modules",
+    "title": "runpy— Locating and executing Python modules¶"
+  },
+  "importlib": {
+    "url": "https://docs.python.org/3/library/importlib.html",
+    "category": "importlib— The implementation ofimport",
+    "title": "importlib— The implementation ofimport¶"
+  },
+  "importlib.abc": {
+    "url": "https://docs.python.org/3/library/importlib.html",
+    "category": "importlib— The implementation ofimport",
+    "title": "importlib.abc– Abstract base classes related to import¶"
+  },
+  "importlib.machinery": {
+    "url": "https://docs.python.org/3/library/importlib.html",
+    "category": "importlib— The implementation ofimport",
+    "title": "importlib.machinery– Importers and path hooks¶"
+  },
+  "importlib.util": {
+    "url": "https://docs.python.org/3/library/importlib.html",
+    "category": "importlib— The implementation ofimport",
+    "title": "importlib.util– Utility code for importers¶"
+  },
+  "can-be-imported": {
+    "url": "https://docs.python.org/3/library/importlib.html",
+    "category": "importlib— The implementation ofimport",
+    "title": "can-be-imported"
+  },
+  "importlib.resources": {
+    "url": "https://docs.python.org/3/library/importlib.resources.html",
+    "category": "importlib.resources– Package resource reading, opening and access",
+    "title": "importlib.resources– Package resource reading, opening and access¶"
+  },
+  "importlib.resources.abc": {
+    "url": "https://docs.python.org/3/library/importlib.resources.abc.html",
+    "category": "importlib.resources.abc– Abstract base classes for resources",
+    "title": "importlib.resources.abc– Abstract base classes for resources¶"
+  },
+  "importlib.metadata": {
+    "url": "https://docs.python.org/3/library/importlib.metadata.html",
+    "category": "importlib.metadata– Accessing package metadata",
+    "title": "importlib.metadata– Accessing package metadata¶"
+  },
+  "search-path": {
+    "url": "https://docs.python.org/3/library/sys_path_init.html",
+    "category": "The initialization of thesys.pathmodule search path",
+    "title": "The initialization of thesys.pathmodule search path¶"
+  },
+  "ast": {
+    "url": "https://docs.python.org/3/library/ast.html",
+    "category": "ast— Abstract Syntax Trees",
+    "title": "ast— Abstract Syntax Trees¶"
+  },
+  "symtable": {
+    "url": "https://docs.python.org/3/library/symtable.html",
+    "category": "symtable— Access to the compiler’s symbol tables",
+    "title": "symtable— Access to the compiler’s symbol tables¶"
+  },
+  "token": {
+    "url": "https://docs.python.org/3/library/token.html",
+    "category": "token— Constants used with Python parse trees",
+    "title": "token— Constants used with Python parse trees¶"
+  },
+  "keyword": {
+    "url": "https://docs.python.org/3/library/keyword.html",
+    "category": "keyword— Testing for Python keywords",
+    "title": "keyword— Testing for Python keywords¶"
+  },
+  "tokenize": {
+    "url": "https://docs.python.org/3/library/tokenize.html",
+    "category": "tokenize— Tokenizer for Python source",
+    "title": "tokenize— Tokenizer for Python source¶"
+  },
+  "tabnanny": {
+    "url": "https://docs.python.org/3/library/tabnanny.html",
+    "category": "tabnanny— Detection of ambiguous indentation",
+    "title": "tabnanny— Detection of ambiguous indentation¶"
+  },
+  "pyclbr": {
+    "url": "https://docs.python.org/3/library/pyclbr.html",
+    "category": "pyclbr— Python module browser support",
+    "title": "pyclbr— Python module browser support¶"
+  },
+  "py_compile": {
+    "url": "https://docs.python.org/3/library/py_compile.html",
+    "category": "py_compile— Compile Python source files",
+    "title": "py_compile— Compile Python source files¶"
+  },
+  "compileall": {
+    "url": "https://docs.python.org/3/library/compileall.html",
+    "category": "compileall— Byte-compile Python libraries",
+    "title": "compileall— Byte-compile Python libraries¶"
+  },
+  "dis": {
+    "url": "https://docs.python.org/3/library/dis.html",
+    "category": "dis— Disassembler for Python bytecode",
+    "title": "dis— Disassembler for Python bytecode¶"
+  },
+  "pickletools": {
+    "url": "https://docs.python.org/3/library/pickletools.html",
+    "category": "pickletools— Tools for pickle developers",
+    "title": "pickletools— Tools for pickle developers¶"
+  },
+  "msvcrt": {
+    "url": "https://docs.python.org/3/library/msvcrt.html",
+    "category": "msvcrt— Useful routines from the MS VC++ runtime",
+    "title": "msvcrt— Useful routines from the MS VC++ runtime¶"
+  },
+  "winreg": {
+    "url": "https://docs.python.org/3/library/winreg.html",
+    "category": "winreg— Windows registry access",
+    "title": "winreg— Windows registry access¶"
+  },
+  "winsound": {
+    "url": "https://docs.python.org/3/library/winsound.html",
+    "category": "winsound— Sound-playing interface for Windows",
+    "title": "winsound— Sound-playing interface for Windows¶"
+  },
+  "posix": {
+    "url": "https://docs.python.org/3/library/posix.html",
+    "category": "posix— The most common POSIX system calls",
+    "title": "posix— The most common POSIX system calls¶"
+  },
+  "pwd": {
+    "url": "https://docs.python.org/3/library/pwd.html",
+    "category": "pwd— The password database",
+    "title": "pwd— The password database¶"
+  },
+  "grp": {
+    "url": "https://docs.python.org/3/library/grp.html",
+    "category": "grp— The group database",
+    "title": "grp— The group database¶"
+  },
+  "termios": {
+    "url": "https://docs.python.org/3/library/termios.html",
+    "category": "termios— POSIX style tty control",
+    "title": "termios— POSIX style tty control¶"
+  },
+  "tty": {
+    "url": "https://docs.python.org/3/library/tty.html",
+    "category": "tty— Terminal control functions",
+    "title": "tty— Terminal control functions¶"
+  },
+  "pty": {
+    "url": "https://docs.python.org/3/library/pty.html",
+    "category": "pty— Pseudo-terminal utilities",
+    "title": "pty— Pseudo-terminal utilities¶"
+  },
+  "fcntl": {
+    "url": "https://docs.python.org/3/library/fcntl.html",
+    "category": "fcntl— Thefcntlandioctlsystem calls",
+    "title": "fcntl— Thefcntlandioctlsystem calls¶"
+  },
+  "resource": {
+    "url": "https://docs.python.org/3/library/resource.html",
+    "category": "resource— Resource usage information",
+    "title": "resource— Resource usage information¶"
+  },
+  "syslog": {
+    "url": "https://docs.python.org/3/library/syslog.html",
+    "category": "syslog— Unix syslog library routines",
+    "title": "syslog— Unix syslog library routines¶"
+  },
+  "getopt": {
+    "url": "https://docs.python.org/3/library/getopt.html",
+    "category": "getopt— C-style parser for command line options",
+    "title": "getopt— C-style parser for command line options¶"
+  }
+}

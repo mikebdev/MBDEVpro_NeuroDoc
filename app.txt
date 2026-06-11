@@ -1,0 +1,3 @@
+[2026-05-30 11:00:12] [INFO] [neurodoc] Logging started! NEWLY
+[2026-05-30 11:00:13] [INFO] [neurodoc] Database pool initialized successfully
+[2026-05-30 11:00:13] [INFO] [neurodoc] SQLitePersistentQueue initialized successfully from tasks.db. Restored pending tasks.
