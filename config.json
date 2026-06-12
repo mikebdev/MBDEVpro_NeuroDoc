@@ -1,0 +1,13 @@
+[
+  {
+    "logger name": "neurodoc",
+    "logging file": "app.txt",
+    "logging level": 20,
+    "do logging": true,
+    "tasks file name": "tasks.json",
+    "nlp": "yes",
+    "session commands": [],
+    "neurodoc tasks": [],
+    "nlp questions": []
+  }
+]
