@@ -1,4 +1,3 @@
-
 rich
 orjson
 aiofiles
@@ -7,3 +6,12 @@ aiohttp
 pyjwt
 aiosqlite
 psutil
+beautifulsoup4
+lxml
+pandas
+spacy
+symspellpy
+rapidfuzz
+rich
+selenium
+playwright
